@@ -5,7 +5,7 @@ The game features:
 
 Fast-paced running and flying mechanics.
 Reusable bouncing shells.
-Apple collectibles and speed boosts.
+Apple collectibles and speed boosts
 A chasing snail enemy.
 Multiple difficulty zones and themed environments.
 Development Status: Work in Progress
